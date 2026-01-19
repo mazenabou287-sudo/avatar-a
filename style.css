@@ -12,8 +12,8 @@ body{
     align-items: center;
 }
 .container{
-    width: 90%;
-    height: 700px;
+    width: 95vw;
+    height: 95vh;
     background-image: linear-gradient(to right, rgba(1, 1, 25, 0.844) 30%, rgba(0, 0, 0, 0.589)),
     url(bg.webp);
     background-size: cover;
